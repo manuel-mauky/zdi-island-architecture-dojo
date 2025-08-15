@@ -1,0 +1,13 @@
+body {
+  --color-light: #f4f1de;
+  --color-light-accent: #f2cc8f;
+  --color-highlight: #e07a5f;
+  --color-highlight-dark: #8f5d5d;
+  --color-primary: #81b29a;
+  --color-primary-dark: #5f797b;
+  --color-dark: #3d405b;
+
+  background-color: var(--color-light);
+
+  --text-color: var(--color-dark);
+}

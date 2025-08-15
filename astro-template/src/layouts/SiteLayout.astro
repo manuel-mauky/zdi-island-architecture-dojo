@@ -1,0 +1,30 @@
+---
+import "reset-css"
+import '../styles.css'
+---
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Fictional Product Landing Page</title>
+</head>
+<body>
+
+<header class="full-bleed">
+    <nav>
+        <h1>
+            <a href="/">Fictional Product</a>
+        </h1>
+        <a href="/documentation">Documentation</a>
+        <a href="/blog">Blog</a>
+        <a href="/sign-in">Sign In</a>
+    </nav>
+</header>
+<main>
+    <slot/>
+</main>
+<footer class="full-bleed">
+    Legal info
+</footer>
+</body>
+</html>

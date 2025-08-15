@@ -1,0 +1,38 @@
+@import "layout.css";
+@import "color-theme.css";
+@import "font-styles.css";
+
+body > header {
+  padding: 1rem;
+  background-color: var(--color-primary);
+
+  a {
+    color: var(--color-light);
+  }
+  a:hover {
+    color: var(--color-light-accent);
+  }
+
+  nav {
+    display: flex;
+    gap: 1rem;
+    h1 {
+      font-size: 1.5rem;
+      padding-right: 3rem;
+      margin: 0;
+    }
+  }
+}
+
+.dynamic-island {
+  border: solid 1px var(--color-highlight);
+}
+
+.static-island {
+  border: solid 1px var(--color-primary-dark);
+}
+
+.task {
+  border: solid 1px var(--color-highlight);
+  display: inline-block;
+}
