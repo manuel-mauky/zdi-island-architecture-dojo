@@ -1,6 +1,6 @@
 ---
+title: New Website available
 ---
-
 # New Website available
 
 We're happy to announce that our new website is finally available.

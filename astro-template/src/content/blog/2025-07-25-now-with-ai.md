@@ -1,6 +1,6 @@
 ---
+title: Now with AI
 ---
-
 # Now with AI
 
 Our newest product will now include various AI features to make the live of our customers better than ever.

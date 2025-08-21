@@ -1,6 +1,6 @@
 ---
+title: Product launch postponed
 ---
-
 # Product launch postponed
 
 Due to the ongoing effort of [adding AI features](/blog/2025-07-25-now-with-ai), we have to postpone the launch of our
